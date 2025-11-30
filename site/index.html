@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOTR Loremaster - Mysteries of Middle-earth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fauna+One&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #c5a059;
+            --dark-bg: #111111;
+            --card-bg: #1a1a1a;
+            --text-light: #e0e0e0;
+            --parchment: #f0e6d2;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Fauna One', serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif;
+            color: var(--primary-gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1462759353907-b2ea5ebd72e7?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid var(--primary-gold);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px #000;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            color: var(--parchment);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background-color: transparent;
+            border: 2px solid var(--primary-gold);
+            color: var(--primary-gold);
+            text-decoration: none;
+            font-family: 'Cinzel', serif;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-gold);
+            color: var(--dark-bg);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        /* Sections */
+        section {
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #333;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Grid System */
+        .lore-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .lore-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            padding: 20px;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+
+        .lore-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+        }
+
+        .lore-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--primary-gold);
+            padding-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        footer a {
+            color: var(--primary-gold);
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LOTR Loremaster</h1>
+        <p>Ancient lore, legends, and tales from the depths of Middle-earth.</p>
+        <a href="https://instagram.com/lotr_loremaster" target="_blank" class="btn">Follow on Instagram</a>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About the Lore</h2>
+            <p>Welcome, traveler. This archive is dedicated to compiling and sharing the history of the unique universe created by J.R.R. Tolkien, from The Silmarillion to The Lord of the Rings. From the light of Valinor to the shadows of Mordor, you shall find every detail here.</p>
+        </section>
+
+        <section id="posts">
+            <h2>Recent Chronicles</h2>
+            <div class="lore-grid">
+                <div class="lore-card">
+                    <h3>The Silmarils</h3>
+                    <p>The tragic tale of the three jewels crafted by Fëanor, holding the captured light of the Two Trees of Valinor.</p>
+                </div>
+                <div class="lore-card">
+                    <h3>The Fall of Gondolin</h3>
+                    <p>The founding, glory, and ultimate destruction of the Hidden Kingdom by the armies of Morgoth.</p>
+                </div>
+                <div class="lore-card">
+                    <h3>Rings of Power</h3>
+                    <p>The rings forged for Elves, Dwarves, and Men, and the dominion of the One Ring to rule them all.</p>
+                </div>
+            </div>
+            <a href="https://instagram.com/lotr_loremaster" class="btn" style="margin-top: 30px;">Read All Tales</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 LOTR Loremaster. All rights reserved.</p>
+        <p>Design by: <a href="#">LoreMaster</a></p>
+    </footer>
+
+</body>
+</html>
+```
